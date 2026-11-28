@@ -1,0 +1,4 @@
+@RULES.md
+@AGENTS.md
+@TOOLS.md
+@INDEX.md
